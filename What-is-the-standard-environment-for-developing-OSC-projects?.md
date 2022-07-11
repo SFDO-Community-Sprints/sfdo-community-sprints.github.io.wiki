@@ -1,1 +1,3 @@
-temp
+- cci flows - standard starting point across repos
+- VS code extensions
+- scratch org definitions
