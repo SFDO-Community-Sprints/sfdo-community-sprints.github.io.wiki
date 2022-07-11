@@ -1,1 +1,12 @@
-temp
+- Slack
+- Github
+- CumulusCI
+- Metecho
+- Quip
+- Scratch Orgs
+- Snowfakery
+- Metadeploy
+- sfdx
+- VS Code
+- Zoom
+- Trailblazer Community
