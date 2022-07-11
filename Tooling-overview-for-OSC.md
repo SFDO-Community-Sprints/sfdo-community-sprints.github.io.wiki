@@ -1,3 +1,8 @@
+To be included in each repo:
+What are the prerequisites for contributing to this project?
+
+What are the prerequisites for using this project's outputs?
+
 - Slack
 - Github
 - CumulusCI
